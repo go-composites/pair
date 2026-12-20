@@ -3,14 +3,14 @@ module github.com/go-composites/pair
 go 1.27.1
 
 require (
-	github.com/go-composites/array v0.0.0-20261216094100-7f94feae20e1
-	github.com/onsi/ginkgo/v2 v2.38.0
-	github.com/onsi/gomega v1.46.0
+	github.com/go-composites/array v0.0.0-20261220001847-7890fe8915aa
+	github.com/onsi/ginkgo/v2 v2.39.1
+	github.com/onsi/gomega v1.47.1
 )
 
 require (
 	github.com/Masterminds/semver/v3 v3.5.0 // indirect
-	github.com/go-composites/error v0.0.0-20261214095210-2914cde48bfc // indirect
+	github.com/go-composites/error v0.0.0-20261218011107-4548a2e9a8b4 // indirect
 	github.com/go-composites/null v0.0.0-20261129154630-ed7a55b36d76 // indirect
 	github.com/go-composites/result v0.0.0-20261212114449-994f5bb66531 // indirect
 	github.com/go-logr/logr v1.4.4 // indirect
