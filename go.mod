@@ -4,8 +4,8 @@ go 1.27.1
 
 require (
 	github.com/go-composites/array v0.0.0-20261223015414-c150d3167013
-	github.com/onsi/ginkgo/v2 v2.40.2
-	github.com/onsi/gomega v1.47.4
+	github.com/onsi/ginkgo/v2 v2.40.3
+	github.com/onsi/gomega v1.47.5
 )
 
 require (
